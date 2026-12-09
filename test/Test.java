@@ -30,9 +30,7 @@ public class Test {
     System.out.println();
     System.out.println("// oracle.com - latest");
     checkOracleJDK("27", "latest");
-    checkOracleJDK("26", "latest");
     checkOracleJDK("25", "latest");
-    checkOracleJDK("21", "latest");
 
     System.out.println();
     System.out.println("// oracle.com - archive");
