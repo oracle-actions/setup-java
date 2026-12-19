@@ -7,10 +7,11 @@ This project uses tags and branches for [release management](https://docs.github
 
 ## [Unreleased]
 ### Added
+- Java `29` to the list of Early-Access releases
 - Java `28` to the list of Early-Access releases
-- Java `27` to the list of Early-Access releases
+
 ### Changed
-- Default value of `release` input to Java `26`
+- Default value of `release` input to Java `27`
 
 ## [1.5.0] - 2025-09-19
 ### Changed

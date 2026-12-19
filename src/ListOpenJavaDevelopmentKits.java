@@ -43,13 +43,14 @@ class ListOpenJavaDevelopmentKits {
           Page.of("27") // https://jdk.java.net/27
               .withAlias("27,latest")
               .withAlias("ga,latest"),
-          // JDK: Early-Access Releases (latest)
-          Page.of("28") // https://jdk.java.net/28
-              .withAlias("28,latest")
-              .withAlias("ea,stable")
-              .withAlias("ea,latest"),
           // JDK: Early-Access Releases (stable)
-
+          Page.of("28") // https://jdk.java.net/28
+               .withAlias("28,latest")
+               .withAlias("ea,stable"),
+          // JDK: Early-Access Releases (latest)
+          Page.of("29") // https://jdk.java.net/29
+               .withAlias("29,latest")
+               .withAlias("ea,latest"),
           // Named projects, usually in Early-Access phase
           Page.of("jextract") // https://jdk.java.net/jextract
               .withAlias("jextract,latest")
